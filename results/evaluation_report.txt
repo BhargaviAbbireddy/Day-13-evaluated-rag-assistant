@@ -1,0 +1,6 @@
+HYBRID SEARCH EVALUATION REPORT
+--------------------------------
+Total Queries: 30
+Top-1 Accuracy: 100.00%
+Mean Reciprocal Rank: 1.0000
+Average Retrieval Latency: 0.0201 seconds

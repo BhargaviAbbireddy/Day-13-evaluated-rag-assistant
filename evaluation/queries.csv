@@ -1,0 +1,31 @@
+query,expected_source
+How many casual leaves are employees eligible for?,leave_policy
+How many sick leaves do employees receive?,leave_policy
+Who approves annual leave requests?,leave_policy
+How many days in advance should planned leave be requested?,leave_policy
+How should emergency leave be communicated?,leave_policy
+Can employees work from home?,work_from_home
+Who approves work from home requests?,work_from_home
+When should employees be available while working from home?,work_from_home
+Are online meetings mandatory?,work_from_home
+Which devices should employees use for company data?,work_from_home
+Can confidential information be shared publicly?,work_from_home
+How can employees report technical issues?,it_support
+What does every support ticket receive?,it_support
+How should critical system issues be reported?,it_support
+Who handles password reset requests?,it_support
+Can employees share their passwords?,it_support
+How many casual leaves are provided annually?,leave_policy
+What is the annual sick leave allowance?,leave_policy
+Who should receive planned leave requests?,leave_policy
+What is the minimum notice for planned leave?,leave_policy
+What should employees do during emergency leave?,leave_policy
+Is manager approval needed for remote work?,work_from_home
+Should employees attend scheduled online meetings?,work_from_home
+Can personal devices be used for company data?,work_from_home
+How should confidential company information be handled?,work_from_home
+Where can employees raise IT issues?,it_support
+Does each IT ticket have a unique identifier?,it_support
+What should employees do about critical system problems?,it_support
+Which team resets employee passwords?,it_support
+Is password sharing allowed?,it_support
